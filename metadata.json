@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Hannah Boey — AI & ML Portfolio",
+  "description": "AI/ML systems portfolio with interactive live model demos and a custom project content management studio.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

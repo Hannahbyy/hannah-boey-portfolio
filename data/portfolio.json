@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "ownerName": "Hannah Boey",
+    "roleTitle": "Applied AI & Machine Learning Engineer",
+    "location": "Kuala Lumpur · Remote",
+    "heroHeadline": "Designing verifiable AI systems from model weights to live interfaces.",
+    "heroSummary": "I build production computer vision pipelines, low-latency retrieval engines, and interpretable ML tooling—turning research prototypes into interactive software.",
+    "aboutHeading": "Systems engineered for clarity, calibration, and real-world latency.",
+    "aboutBody": "Every project on this site pairs reproducible model architecture with an interactive sandbox so engineers and researchers can inspect failure modes, latency curves, and confidence calibration firsthand.",
+    "email": "hannah.boey@mlstudio.dev",
+    "githubUrl": "https://github.com",
+    "linkedinUrl": "https://linkedin.com",
+    "heroImage": "/src/assets/images/hero_ml_studio_1797150030893.jpg"
+  },
+  "projects": [
+    {
+      "id": "optical-metrology-vision",
+      "title": "Optical Metrology & Edge Attention",
+      "subtitle": "Sub-millimeter surface defect segmentation on quantized edge accelerators",
+      "category": "Computer Vision",
+      "year": "2026",
+      "featured": true,
+      "status": "published",
+      "coverImage": "/src/assets/images/project_vision_inspector_1797150032359.jpg",
+      "summary": "A lightweight spatial-attention vision architecture compiled to INT8 ONNX Runtime for real-time optical calibration and micro-fracture inspection at 60 FPS.",
+      "architectureNotes": "Combines a MobileViT-inspired depthwise encoder with multi-scale Sobel gradient priors. Calibration targets are localized with sub-pixel homography estimation before running patch-level defect scoring. Quantization-aware training preserves 99.1% of FP32 F1 accuracy while cutting inference memory by 3.8x.",
+      "techStack": [
+        "PyTorch",
+        "ONNX Runtime",
+        "OpenCV",
+        "TensorRT",
+        "TypeScript"
+      ],
+      "metrics": [
+        {
+          "label": "Frame Latency",
+          "value": "11.4 ms"
+        },
+        {
+          "label": "mIoU Accuracy",
+          "value": "94.8%"
+        },
+        {
+          "label": "Model Footprint",
+          "value": "8.2 MB"
+        }
+      ],
+      "demoType": "vision-classifier",
+      "liveDemoUrl": "",
+      "repoUrl": "https://github.com",
+      "paperUrl": "",
+      "createdAt": "2026-09-12T08:00:00.000Z",
+      "updatedAt": "2026-11-28T10:15:00.000Z"
+    },
+    {
+      "id": "hybrid-semantic-rag",
+      "title": "Hybrid Semantic Retrieval Engine",
+      "subtitle": "Sparse-dense vector indexing with deterministic citation grounding",
+      "category": "NLP & LLMs",
+      "year": "2026",
+      "featured": true,
+      "status": "published",
+      "coverImage": "/src/assets/images/project_semantic_rag_1797150030481.jpg",
+      "summary": "High-precision document retrieval architecture blending BM25 lexical scoring with normalized dense embeddings and reciprocal rank fusion for technical corpora.",
+      "architectureNotes": "Ingests structured technical PDFs and Markdown specifications into fixed-overlap semantic chunks. Queries execute dual lexical + dense cosine lookups in parallel, fused via RRF before passing top-ranked passages to a calibrated citation verifier.",
+      "techStack": [
+        "Python",
+        "FAISS",
+        "FastAPI",
+        "Embeddings",
+        "React"
+      ],
+      "metrics": [
+        {
+          "label": "Recall@10",
+          "value": "96.4%"
+        },
+        {
+          "label": "Query P95",
+          "value": "18 ms"
+        },
+        {
+          "label": "Citation Precision",
+          "value": "98.1%"
+        }
+      ],
+      "demoType": "semantic-rag",
+      "liveDemoUrl": "",
+      "repoUrl": "https://github.com",
+      "paperUrl": "",
+      "createdAt": "2026-07-04T09:30:00.000Z",
+      "updatedAt": "2026-11-15T14:20:00.000Z"
+    },
+    {
+      "id": "calibrated-token-sampler",
+      "title": "Calibrated Token Sampling Lab",
+      "subtitle": "Interactive logit-lens visualizer for temperature & top-k decoding",
+      "category": "NLP & LLMs",
+      "year": "2025",
+      "featured": false,
+      "status": "published",
+      "coverImage": "/src/assets/images/project_transformer_lab_1797150030989.jpg",
+      "summary": "Diagnostic workbench for inspecting next-token probability distributions, entropy shifts, and tail-truncation behavior across autoregressive language models.",
+      "architectureNotes": "Exposes raw pre-softmax logits from transformer decoder heads and renders live sensitivity curves as temperature and top-k parameters change. Built to help engineers debug hallucination spikes on structured JSON and code-generation tasks.",
+      "techStack": [
+        "Transformers",
+        "JAX",
+        "WebAssembly",
+        "TypeScript"
+      ],
+      "metrics": [
+        {
+          "label": "JSON Schema Pass",
+          "value": "99.4%"
+        },
+        {
+          "label": "Entropy Reduction",
+          "value": "-41%"
+        },
+        {
+          "label": "Overhead",
+          "value": "0.3 ms"
+        }
+      ],
+      "demoType": "token-sampling",
+      "liveDemoUrl": "",
+      "repoUrl": "https://github.com",
+      "paperUrl": "",
+      "createdAt": "2025-10-18T11:00:00.000Z",
+      "updatedAt": "2026-04-02T16:40:00.000Z"
+    },
+    {
+      "id": "streaming-telemetry-anomaly",
+      "title": "Streaming Telemetry Anomaly Monitor",
+      "subtitle": "Adaptive rolling Z-score and drift detector for high-frequency sensor streams",
+      "category": "Time Series & RL",
+      "year": "2025",
+      "featured": false,
+      "status": "published",
+      "coverImage": "/src/assets/images/project_timeseries_anomaly_1797150031153.jpg",
+      "summary": "Zero-cold-start anomaly detection pipeline for industrial IoT and inference cluster telemetry using adaptive sliding windows and spike suppression.",
+      "architectureNotes": "Maintains Welford online variance estimates over configurable sliding windows so sudden distributional drift or transient spikes trigger alerts in under 5 milliseconds without storing unbounded history.",
+      "techStack": [
+        "Rust",
+        "PyTorch",
+        "Kafka",
+        "SVG",
+        "TypeScript"
+      ],
+      "metrics": [
+        {
+          "label": "F1 Score",
+          "value": "0.93"
+        },
+        {
+          "label": "False Alarm Rate",
+          "value": "0.4%"
+        },
+        {
+          "label": "Throughput",
+          "value": "120k/s"
+        }
+      ],
+      "demoType": "anomaly-detector",
+      "liveDemoUrl": "",
+      "repoUrl": "https://github.com",
+      "paperUrl": "",
+      "createdAt": "2025-05-09T07:45:00.000Z",
+      "updatedAt": "2026-02-19T12:10:00.000Z"
+    }
+  ]
+}
